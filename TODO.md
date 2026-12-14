@@ -15,15 +15,15 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom |  |
-| Étudiant 1 : numéro étudiant | |
-| Étudiant 1 : user Git | |
+| Étudiant 1 : nom, prénom | Velonjara Mohadjy Joevin |
+| Étudiant 1 : numéro étudiant | ETU004683 |
+| Étudiant 1 : user Git | Joévin Velonjara |
 | Étudiant 2 : nom, prénom | RAKOTOARISEDY Elisoa Andrea |
 | Étudiant 2 : numéro étudiant | ETU004698 |
-| Étudiant 2 : user Git |  |
+| Étudiant 2 : user Git | Elisoa Andrea Rakotoarisedy |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git | https://gitlab.com/mes-group7771851/TP_DUO_MOTO.git |
+| Date de dernière mise à jour | 15:49 |
 
 ## Avancement global
 
@@ -45,8 +45,8 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | Joevin | À faire | |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elisoa | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
