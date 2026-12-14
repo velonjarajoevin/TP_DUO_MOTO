@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="680" viewBox="0 0 1150 680" role="img" aria-labelledby="title description">
+  <title id="title">MCD de la coopérative de livraison à moto</title>
+  <desc id="description">Diagramme des motos, livreurs, tournées, dépôts, zones, distances, pannes et paramètres de salaire.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#34495e"/>
+    </marker>
+    <style>
+      .entity { fill: #ffffff; stroke: #263b53; stroke-width: 2; rx: 8; }
+      .head { fill: #263b53; }
+      .headtext { fill: #ffffff; font: bold 17px sans-serif; }
+      .field { fill: #263238; font: 14px sans-serif; }
+      .edge { fill: none; stroke: #34495e; stroke-width: 2; marker-end: url(#arrow); }
+      .card { fill: #172b4d; font: bold 13px sans-serif; }
+      .note { fill: #5d6d7e; font: 13px sans-serif; }
+    </style>
+  </defs>
+  <rect width="1150" height="680" fill="#f5f7fa"/>
+  <text x="575" y="28" text-anchor="middle" fill="#172b4d" font-family="sans-serif" font-size="22" font-weight="bold">Coopérative de livraison à moto — modèle conceptuel</text>
+
+  <!-- Relations are drawn first so entity boxes remain clear. -->
+  <path class="edge" d="M300 105 H365 V280 H450"/>
+  <text class="card" x="328" y="95">1</text><text class="card" x="430" y="270">N</text>
+  <path class="edge" d="M850 105 H780 V280 H700"/>
+  <text class="card" x="825" y="95">1</text><text class="card" x="710" y="270">N</text>
+  <path class="edge" d="M175 170 V240"/>
+  <text class="card" x="185" y="190">1</text><text class="card" x="185" y="235">N</text>
+  <path class="edge" d="M300 550 H450"/>
+  <text class="card" x="320" y="540">1</text><text class="card" x="430" y="540">N</text>
+  <path class="edge" d="M850 550 H700"/>
+  <text class="card" x="825" y="540">1</text><text class="card" x="710" y="540">N</text>
+  <path class="edge" d="M575 480 V430"/>
+  <text class="card" x="585" y="470">1</text><text class="card" x="585" y="445">N</text>
+
+  <!-- MOTO -->
+  <g transform="translate(50 40)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">MOTO</text>
+    <text class="field" x="14" y="58">PK id</text><text class="field" x="14" y="82">UQ immatriculation</text>
+    <text class="field" x="14" y="106">versement_minimum</text>
+  </g>
+  <!-- LIVREUR -->
+  <g transform="translate(850 40)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">LIVREUR</text>
+    <text class="field" x="14" y="65">PK id</text><text class="field" x="14" y="91">nom</text><text class="field" x="14" y="115">prenom</text>
+  </g>
+  <!-- TOURNEE -->
+  <g transform="translate(450 230)">
+    <rect class="entity" width="250" height="200"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">TOURNEE</text>
+    <text class="field" x="14" y="57">PK id</text><text class="field" x="14" y="80">FK moto_id, livreur_id</text>
+    <text class="field" x="14" y="103">FK depot_id, zone_id</text><text class="field" x="14" y="126">date_debut, date_fin</text>
+    <text class="field" x="14" y="149">recette, carburant</text><text class="field" x="14" y="178">Fin après début</text>
+  </g>
+  <!-- PANNE -->
+  <g transform="translate(50 240)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">PANNE</text>
+    <text class="field" x="14" y="62">PK id</text><text class="field" x="14" y="86">FK moto_id</text>
+    <text class="field" x="14" y="110">date_debut, date_fin</text>
+  </g>
+  <!-- PARAMETRE_SALAIRE -->
+  <g transform="translate(850 240)">
+    <rect class="entity" width="250" height="150"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle" font-size="15">PARAMETRE_SALAIRE</text>
+    <text class="field" x="14" y="62">PK id</text><text class="field" x="14" y="86">pct_haut, pct_bas</text>
+    <text class="field" x="14" y="110">UQ date_application</text><text class="note" x="14" y="135">Historique des taux</text>
+  </g>
+  <!-- DEPOT -->
+  <g transform="translate(50 480)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">DEPOT</text>
+    <text class="field" x="14" y="65">PK id</text><text class="field" x="14" y="91">UQ nom</text>
+  </g>
+  <!-- DISTANCE -->
+  <g transform="translate(450 480)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">DISTANCE</text>
+    <text class="field" x="14" y="65">PK/FK depot_id</text><text class="field" x="14" y="91">PK/FK zone_id</text>
+    <text class="field" x="14" y="115">km</text>
+  </g>
+  <!-- ZONE -->
+  <g transform="translate(850 480)">
+    <rect class="entity" width="250" height="130"/>
+    <path class="head" d="M8 0 H242 Q250 0 250 8 V34 H0 V8 Q0 0 8 0Z"/>
+    <text class="headtext" x="125" y="23" text-anchor="middle">ZONE</text>
+    <text class="field" x="14" y="65">PK id</text><text class="field" x="14" y="91">UQ nom</text>
+  </g>
+  <text class="note" x="575" y="650" text-anchor="middle">Les paramètres de salaire sont indépendants et appliqués selon date_application.</text>
+</svg>

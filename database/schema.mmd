@@ -1,0 +1,54 @@
+erDiagram
+    MOTO ||--o{ TOURNEE : utilise
+    LIVREUR ||--o{ TOURNEE : effectue
+    DEPOT ||--o{ DISTANCE : origine
+    ZONE ||--o{ DISTANCE : destination
+    DISTANCE ||--o{ TOURNEE : correspond_a
+    MOTO ||--o{ PANNE : subit
+
+    MOTO {
+        int id PK
+        string immatriculation UK
+        decimal versement_minimum
+    }
+    LIVREUR {
+        int id PK
+        string nom
+        string prenom
+    }
+    DEPOT {
+        int id PK
+        string nom UK
+    }
+    ZONE {
+        int id PK
+        string nom UK
+    }
+    DISTANCE {
+        int depot_id PK, FK
+        int zone_id PK, FK
+        decimal km
+    }
+    TOURNEE {
+        int id PK
+        int moto_id FK
+        int livreur_id FK
+        int depot_id FK
+        int zone_id FK
+        datetime date_debut
+        datetime date_fin
+        decimal recette
+        decimal carburant
+    }
+    PANNE {
+        int id PK
+        int moto_id FK
+        date date_debut
+        date date_fin
+    }
+    PARAMETRE_SALAIRE {
+        int id PK
+        decimal pct_haut
+        decimal pct_bas
+        date date_application UK
+    }
