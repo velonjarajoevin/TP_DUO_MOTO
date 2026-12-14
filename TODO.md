@@ -43,14 +43,15 @@
 
 ## 0. Préparation
 
+
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | Joevin | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elisoa | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | Elisoa | En cours | Dépôt GitLab et remote `origin` présents ; partage enseignant à confirmer. |
+| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Elisoa | En cours | Flight 3.19.5 est présent dans `vendor`; Composer CLI absent et affichage web non vérifié. |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Elisoa | Fait | Structure existante dans `projet/app` : Controllers, Models, views et config. |
+| [ ] | Connexion à la base configurée et testée | Étudiant 1* | En cours | Le projet utilise SQLite actuellement ; le choix du groupe est MySQL. |
+| [x] | Répartition des tâches entre les deux membres du binôme | Elisoa / Étudiant 1* | Fait | Répartition proposée dans les colonnes « Qui » ; prénom de l'étudiant 1 à renseigner. |
+| [ ] | Lecture complète du sujet et liste des questions au besoin | Elisoa | Bloqué | Le PDF indiqué n'est pas accessible au chemin fourni ; seule la checklist du chat est disponible. |
 
 ## 1. Conception de la base de données
 
